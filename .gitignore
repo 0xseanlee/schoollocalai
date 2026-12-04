@@ -1,0 +1,10 @@
+*.gguf
+*.ipa
+*.apk
+*.log
+.env
+engine/
+models/
+workspace/
+reports/
+__pycache__/
